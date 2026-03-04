@@ -10,14 +10,7 @@ Pausa e retoma o video do navegador automaticamente. Se o rosto some da webcam p
 
 ## Instalacao rapida
 
-```bash
-# Dentro do repo
-cd src
-chmod +x setup.sh
-./setup.sh
-```
-
-Ou execute diretamente a partir da raiz depois de criarmos o `Makefile`:
+Execute diretamente a partir da raiz depois de criarmos o `Makefile`:
 
 ```bash
 make setup
@@ -26,10 +19,7 @@ make setup
 ## Uso
 
 ```bash
-make run        # da raiz, usa a .venv automaticamente
-# ou dentro de src/
-source .venv/bin/activate
-python main.py
+make run 
 ```
 
 1. Abra o video no navegador (YouTube, Netflix, etc.) e deixe a aba focada.
